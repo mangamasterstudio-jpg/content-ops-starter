@@ -3,26 +3,18 @@ title: Careers
 slug: careers
 sections:
   - title:
-      text: A team that works closely together
+      text: Careers Beyond Mathematics
       color: text-dark
       styles:
         self:
           textAlign: center
       type: TitleBlock
-    subtitle: Section subtitle
+    subtitle: Mathematical Expertise Opens Doors
     text: >
-      There are many variations of passages of Lorem Ipsum available, but the
-      majority have suffered alteration in some form, by injected humour, or
-      randomised words which don't look even slightly believable. If you are
-      going to use a passage of Lorem Ipsum, you need to be sure there isn't
-      anything embarrassing hidden in the middle of text.
-    actions:
-      - label: See open positions
-        url: /
-        icon: arrowRight
-        iconPosition: right
-        style: primary
-        type: Button
+      Many people assume that those who excel in mathematics become accountants, teachers, or academics. The reality is very different: mathematically trained minds thrive in a huge variety of industries and roles.
+
+
+      Mathematical thinking is more than just working with numbers. It is a creative, analytical approach that helps you uncover what truly matters in any situation. Playful yet powerful, this skill set is highly prized by employers across sectors.
     colors: bg-neutral-fg-dark
     styles:
       self:
@@ -32,7 +24,7 @@ sections:
           - pb-40
           - pr-4
         alignItems: center
-        flexDirection: row-reverse
+        flexDirection: col
         justifyContent: center
       text:
         textAlign: center
@@ -41,116 +33,76 @@ sections:
     type: GenericSection
     backgroundImage:
       type: BackgroundImage
-      altText: altText of the image
+      altText: Career opportunities background
       backgroundSize: cover
       backgroundPosition: center
       backgroundRepeat: no-repeat
       opacity: 100
       url: /images/abstract-background.svg
   - title:
-      text: Meet the team
+      text: Skills We Develop
       color: text-dark
       styles:
         self:
           textAlign: center
       type: TitleBlock
-    people:
-      - content/data/person1.json
-      - content/data/person2.json
-      - content/data/person3.json
-      - content/data/person4.json
-      - content/data/person5.json
-      - content/data/person6.json
+    subtitle: Preparing Students for Success
+    items:
+      - title: Communication & Confidence
+        subtitle: Essential Professional Skills
+        text: >-
+          Developing confidence in communication is crucial for success in any field. Our students learn to articulate complex ideas clearly and effectively.
+        colors: bg-neutral-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-8
+              - pl-8
+              - pb-8
+              - pr-8
+            textAlign: left
+            borderRadius: x-large
+            flexDirection: col
+            justifyContent: center
+        type: FeaturedItem
+      - title: Collaboration & Teamwork
+        subtitle: Working Together
+        text: >-
+          Modern professional environments require excellent collaboration skills. We prepare students to work effectively in diverse teams.
+        colors: bg-neutral-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-8
+              - pl-8
+              - pb-8
+              - pr-8
+            textAlign: left
+            borderRadius: x-large
+            flexDirection: col
+            justifyContent: center
+        type: FeaturedItem
+      - title: Critical & Creative Problem-Solving
+        subtitle: Thinking Beyond Numbers
+        text: >-
+          Our students develop the ability to approach challenges from multiple angles, combining analytical rigor with creative thinking.
+        colors: bg-neutral-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-8
+              - pl-8
+              - pb-8
+              - pr-8
+            borderRadius: x-large
+            flexDirection: col
+        type: FeaturedItem
     variant: three-col-grid
     colors: bg-light-fg-dark
     styles:
       self:
         padding:
-          - pt-16
-          - pl-16
           - pb-16
-          - pr-16
-        justifyContent: center
-      subtitle:
-        textAlign: center
-    type: FeaturedPeopleSection
-  - title:
-      text: Open positions
-      color: text-dark
-      styles:
-        self:
-          textAlign: center
-      type: TitleBlock
-    subtitle: Subtitle goes here
-    items:
-      - title: Account Executive
-        subtitle: Sales
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        colors: bg-neutral-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            textAlign: left
-            borderRadius: x-large
-            flexDirection: row
-            justifyContent: center
-        type: FeaturedItem
-      - title: Open Source Engineer
-        subtitle: Marketing
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        colors: bg-neutral-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            textAlign: left
-            borderRadius: x-large
-            flexDirection: row
-            justifyContent: center
-        type: FeaturedItem
-      - title: Senior Software Engineer
-        subtitle: Engineering
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        colors: bg-neutral-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            borderRadius: x-large
-            flexDirection: row
-        type: FeaturedItem
-    actions:
-      - label: Apply now
-        url: /
-        icon: arrowRight
-        iconPosition: right
-        style: primary
-        type: Button
-    variant: toggle-list
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        padding:
-          - pb-40
           - pt-16
           - pl-3
           - pr-3
@@ -158,9 +110,42 @@ sections:
       subtitle:
         textAlign: center
     type: FeaturedItemsSection
+  - title:
+      text: Internship Opportunities
+      color: text-dark
+      type: TitleBlock
+    subtitle: Gain Real-World Experience
+    text: >
+      Our students are regularly informed about a wide range of internship opportunities through guidance sessions. These competitive placements typically take place during the summer holidays, after students have completed their studies at the Institute.
+
+
+      These opportunities allow students to develop professional skills, network with industry leaders, and gain a head start in their careers. They provide an excellent way to gain practical work experience and insight into different industries.
+    actions:
+      - label: Contact Us
+        url: mailto:ptofarides@cymon.institute
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+        type: Button
+    colors: bg-neutral-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-16
+          - pl-8
+          - pb-16
+          - pr-8
+        alignItems: center
+        flexDirection: col
+        justifyContent: center
+      text:
+        textAlign: center
+      subtitle:
+        textAlign: center
+    type: GenericSection
 seo:
-  metaTitle: Careers - Demo site
-  metaDescription: This is the careers page built with Netlify Create.
+  metaTitle: Careers - CYMON Institute
+  metaDescription: Discover career opportunities and professional development at CYMON Private Institute. Mathematical expertise combined with essential professional skills.
   socialImage: /images/main-hero.jpg
   type: Seo
 type: PageLayout
